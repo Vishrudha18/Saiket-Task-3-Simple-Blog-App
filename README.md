@@ -14,6 +14,9 @@ To develop a basic blog application that demonstrates:
 
 ---
 
+## Live Demo
+https://vishrudha18.github.io/Saiket-Task-3-Simple-Blog-App/
+
 ## ✨ Features
 
 - Create blog posts with title and content
